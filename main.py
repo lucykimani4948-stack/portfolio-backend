@@ -143,7 +143,7 @@ h1 {
     </div>
     
     <div class="assignment">
-        <a href="https://github.com/lucykimani4948-stack/bookstore-api" target="_blank">
+        <a href="https://github.com/lucykimani4948-stack/gighub-api" target="_blank">
             <span class="badge">Lesson 6</span>
             <span>Error Handling & Validation</span>
             <span class="lesson-topic">— HTTPException, Custom Validators, Global Handlers</span>
@@ -151,7 +151,7 @@ h1 {
     </div>
     
     <div class="assignment">
-        <a href="https://github.com/lucykimani4948-stack/bookstore-api" target="_blank">
+        <a href="https://github.com/lucykimani4948-stack/gighub-api" target="_blank">
             <span class="badge">Lesson 7</span>
             <span>User Authentication – JWT & Password Hashing</span>
             <span class="lesson-topic">— JWT Tokens, bcrypt, Login/Register Endpoints</span>
@@ -159,7 +159,7 @@ h1 {
     </div>
     
     <div class="assignment">
-        <a href="https://github.com/lucykimani4948-stack/bookstore-api" target="_blank">
+        <a href="https://github.com/lucykimani4948-stack/gighub-api" target="_blank">
             <span class="badge">Lesson 8</span>
             <span>Authorization & Rate Limiting</span>
             <span class="lesson-topic">— RBAC, Dependency Injection, Rate Limiting</span>
@@ -167,7 +167,7 @@ h1 {
     </div>
     
     <div class="assignment">
-        <a href="https://github.com/lucykimani4948-stack/bookstore-api" target="_blank">
+        <a href="https://github.com/lucykimani4948-stack/gighub-api" target="_blank">
             <span class="badge">Lesson 9</span>
             <span>File Uploads & External APIs</span>
             <span class="lesson-topic">— File Validation, httpx, Environment Variables</span>
